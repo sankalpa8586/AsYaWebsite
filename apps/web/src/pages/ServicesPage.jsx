@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
-import { FileText, Palette } from 'lucide-react';
+import { Globe, Code2 } from 'lucide-react';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ServiceCard from '@/components/ServiceCard.jsx';
@@ -9,27 +9,27 @@ import ServiceCard from '@/components/ServiceCard.jsx';
 function ServicesPage() {
   const services = [
     {
-      icon: FileText,
-      title: 'Utility patent drawings',
-      description: 'Precise, USPTO-compliant technical drawings that clearly illustrate the functional aspects and structure of inventions. Accurate, detailed, and delivered fast.',
+      icon: Globe,
+      title: 'New websites and redesigns',
+      description: 'We build your first online storefront or improve the site you already have. We focus on what visitors come to do, from finding your opening hours to completing a purchase.',
       benefits: [
-        'Multiple view angles and cross-sections',
-        'Detailed component labeling and numbering',
-        'Exploded views for complex assemblies',
-        'Full USPTO compliance verification',
-        'Rapid turnaround without quality compromise'
+        'Mobile-friendly business websites',
+        'Online stores and payments',
+        'Appointment booking and inquiry forms',
+        'Faster page loads and clearer navigation',
+        'Search engine optimization',
       ]
     },
     {
-      icon: Palette,
-      title: 'Design patent drawings',
-      description: 'Elegant and professional illustrations that protect the unique ornamental design and appearance of products with visually striking, submission-ready drawings.',
+      icon: Code2,
+      title: 'Custom software and digital products',
+      description: 'We work with your team to map out a process, test a prototype and build an application that fits your business.',
       benefits: [
-        'Multiple perspective views',
-        'Shading and surface detail rendering',
-        'Clean line work and professional finish',
-        'Design patent office requirements met',
-        'High-resolution delivery formats'
+        'Product prototypes and user testing',
+        'Web and mobile applications',
+        'Customer portals and team dashboards',
+        'Automated reports and notifications',
+        'Integrations with your existing tools',
       ]
     }
   ];
@@ -38,7 +38,7 @@ function ServicesPage() {
     <>
       <Helmet>
         <title>Services - ASYA Solutions</title>
-        <meta name="description" content="Professional patent illustration services including utility patent drawings and design patent drawings with USPTO compliance and rapid turnaround." />
+        <meta name="description" content="Launch or redesign your website, sell online and build custom applications with ASYA Solutions." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -57,7 +57,7 @@ function ServicesPage() {
                   Our services
                 </h1>
                 <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                  Comprehensive patent illustration services tailored to protect your intellectual property with technical precision and visual clarity.
+                  Whether you run a local shop or manage a growing team, we build tools for the work you do every day.
                 </p>
               </motion.div>
 

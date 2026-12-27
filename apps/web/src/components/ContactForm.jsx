@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -6,7 +6,6 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
-import { toast } from 'sonner';
 
 const formSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
@@ -15,31 +14,19 @@ const formSchema = z.object({
 });
 
 function ContactForm() {
-  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const {
     register,
     handleSubmit,
     formState: { errors },
-    reset
+
   } = useForm({
     resolver: zodResolver(formSchema)
   });
 
-  const onSubmit = async (data) => {
-    setIsSubmitting(true);
-    
-    try {
-      await new Promise(resolve => setTimeout(resolve, 1500));
-      
-      console.log('Form submitted:', data);
-      toast('Message sent successfully');
-      reset();
-    } catch (error) {
-      toast('Failed to send message. Please try again.');
-    } finally {
-      setIsSubmitting(false);
-    }
+  const onSubmit = ({ name, email, message }) => {
+    const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
+    window.location.href = 'mailto:info@asyasolutions.com?subject=ASYA%20Solutions%20inquiry&body=' + body;
   };
 
   return (
@@ -96,10 +83,11 @@ function ContactForm() {
         type="submit"
         size="lg"
         className="w-full transition-all duration-200 active:scale-[0.98]"
-        disabled={isSubmitting}
+
       >
-        {isSubmitting ? 'Sending...' : 'Send message'}
+        Open email draft
       </Button>
+      <p className="text-sm text-muted-foreground">Send the draft in your email app or email info@asyasolutions.com directly.</p>
     </form>
   );
 }

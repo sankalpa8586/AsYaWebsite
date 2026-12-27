@@ -9,22 +9,22 @@ function PortfolioPage() {
   const designs = [
     {
       id: 1,
-      image: '/images/designs/AsYa_design1.png',
-      title: 'Power drill mechanism',
-      description: 'Detailed utility patent illustration showcasing internal mechanical components and assembly structure',
+      image: '/images/dociqo.jpg',
+      title: 'Dociqo · In development',
+      description: 'We’re building a secure digital vault for personal and family documents. Scan and categorize records, find them instantly and get smart reminders before passports or policies expire. Planned safeguards include advanced encryption, biometric authentication and secure cloud backup so you can access your documents when you need them.',
       featured: true
     },
     {
       id: 2,
-      image: '/images/designs/AsYa_design2.png',
-      title: 'Backhoe excavator',
-      description: 'Technical drawing highlighting hydraulic systems and operational mechanisms'
+      image: '/images/store.jpg',
+      title: 'Online store concept',
+      description: 'A local nursery could let customers browse plants, check availability and place orders from a phone or laptop.'
     },
     {
       id: 3,
-      image: '/images/designs/AsYa_design3.png',
-      title: 'Industrial machinery',
-      description: 'Precision illustration of complex industrial equipment with detailed component views'
+      image: '/images/dashboard.jpg',
+      title: 'Business dashboard concept',
+      description: 'A shared dashboard could help managers compare monthly sales, spot changes in demand and plan inventory.'
     }
   ];
 
@@ -32,7 +32,7 @@ function PortfolioPage() {
     <>
       <Helmet>
         <title>Portfolio - ASYA Solutions</title>
-        <meta name="description" content="Explore our portfolio of professional patent illustrations including utility and design patent drawings for various industries and applications." />
+        <meta name="description" content="Discover Dociqo, a secure family document vault in development, and explore online store and dashboard concepts." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -48,14 +48,14 @@ function PortfolioPage() {
                 className="max-w-3xl mx-auto text-center mb-16"
               >
                 <h1 className="text-4xl md:text-5xl font-bold mb-6 text-balance" style={{ letterSpacing: '-0.02em' }}>
-                  Our portfolio
+                  Products and concepts
                 </h1>
                 <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                  A showcase of our technical expertise in creating precise, USPTO-compliant patent illustrations across diverse industries and applications.
+                  Meet Dociqo, a product we’re developing, and explore two examples of what we can build for your business.
                 </p>
               </motion.div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto auto-rows-[400px]">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
                 {designs.map((design) => (
                   <PortfolioCard
                     key={design.id}

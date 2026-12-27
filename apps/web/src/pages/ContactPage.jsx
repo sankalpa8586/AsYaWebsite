@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 import ContactForm from '@/components/ContactForm.jsx';
@@ -14,31 +14,14 @@ function ContactPage() {
       value: 'info@asyasolutions.com',
       link: 'mailto:info@asyasolutions.com'
     },
-    {
-      icon: Phone,
-      label: 'Phone',
-      value: '+1 (555) 123-4567',
-      link: 'tel:+15551234567'
-    },
-    {
-      icon: MapPin,
-      label: 'Location',
-      value: 'San Francisco, CA',
-      link: null
-    },
-    {
-      icon: Clock,
-      label: 'Hours',
-      value: 'Mon-Fri: 9am-6pm PST',
-      link: null
-    }
+
   ];
 
   return (
     <>
       <Helmet>
         <title>Contact - ASYA Solutions</title>
-        <meta name="description" content="Get in touch with ASYA Solutions for professional patent illustration services. Contact us for quotes, project inquiries, or questions about our services." />
+        <meta name="description" content="Contact ASYA Solutions about a new website, a redesign, custom software or Dociqo." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -57,7 +40,7 @@ function ContactPage() {
                   Get in touch
                 </h1>
                 <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                  Ready to start your patent illustration project? Contact us today for a consultation and quote.
+                  Tell us about your business, the website or software you need, or your questions about Dociqo.
                 </p>
               </motion.div>
 
@@ -117,9 +100,9 @@ function ContactPage() {
                   </div>
 
                   <div className="bg-muted rounded-2xl p-8">
-                    <h3 className="text-lg font-semibold mb-4">Quick response guarantee</h3>
+                    <h3 className="text-lg font-semibold mb-4">What to include</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">
-                      We typically respond to all inquiries within 24 hours during business days. For urgent projects, please mention this in your message and we'll prioritize your request.
+                      Share your current website if you have one, what you want to change and any deadlines. Please leave out sensitive documents.
                     </p>
                   </div>
                 </motion.div>

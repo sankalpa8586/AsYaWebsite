@@ -9,23 +9,23 @@ function AboutPage() {
   const values = [
     {
       icon: Target,
-      title: 'Precision',
-      description: 'Every line, dimension, and detail is crafted with meticulous accuracy to ensure your patent applications meet the highest standards.'
+      title: 'Simplicity',
+      description: 'We design around everyday tasks so customers can find what they need without extra steps.'
     },
     {
       icon: Users,
       title: 'Client-focused',
-      description: 'We work closely with inventors, attorneys, and businesses to understand unique requirements and deliver tailored solutions.'
+      description: 'We ask your team to walk us through the work before we recommend a solution.'
     },
     {
       icon: Award,
-      title: 'Excellence',
-      description: 'Our commitment to quality means every drawing undergoes rigorous review to guarantee USPTO compliance and technical accuracy.'
+      title: 'Quality',
+      description: 'We test key tasks on different screen sizes, from filling out a form to placing an order.'
     },
     {
       icon: Lightbulb,
       title: 'Innovation',
-      description: 'We stay current with patent office requirements and industry best practices to provide cutting-edge illustration services.'
+      description: 'We build prototypes to test new ideas with the people who will use them.'
     }
   ];
 
@@ -33,7 +33,7 @@ function AboutPage() {
     <>
       <Helmet>
         <title>About - ASYA Solutions</title>
-        <meta name="description" content="Learn about ASYA Solutions' mission to deliver professional patent illustrations with technical accuracy, USPTO compliance, and exceptional client service." />
+        <meta name="description" content="Learn how ASYA Solutions works with businesses to design websites, develop software and build digital products." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -52,7 +52,7 @@ function AboutPage() {
                   About ASYA Solutions
                 </h1>
                 <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                  Dedicated to protecting innovations through precise, professional patent illustrations.
+                  We help businesses serve customers online and make everyday work easier.
                 </p>
               </motion.div>
 
@@ -65,16 +65,16 @@ function AboutPage() {
                   className="prose prose-lg max-w-none"
                 >
                   <h2 className="text-2xl md:text-3xl font-semibold mb-4" style={{ letterSpacing: '-0.01em' }}>
-                    Our story
+                    What we build
                   </h2>
                   <p className="text-base text-muted-foreground leading-relaxed mb-6">
-                    ASYA Solutions was founded with a clear mission: to provide inventors and businesses with the highest quality patent illustrations that meet USPTO standards while maintaining rapid turnaround times. We understand that protecting intellectual property is critical, and our team brings years of technical expertise to every project.
+                    For a business that takes bookings by phone, moving online might start with a simple calendar. For a retailer with an existing website, it might mean making checkout easier on a small screen.
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed mb-6">
-                    Our approach combines traditional drafting precision with modern digital tools, ensuring that every drawing captures the essential details of your invention. Whether you need utility patent drawings that showcase functional mechanisms or design patent illustrations that highlight ornamental features, we deliver results that exceed expectations.
+                    We start by understanding where customers get stuck and where your team spends time on repetitive tasks. Then we decide together which changes would make the biggest difference.
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed">
-                    We work with patent attorneys, independent inventors, startups, and established corporations across diverse industries. Our client-centric approach means we take the time to understand your specific needs and deliver customized solutions that support your patent application success.
+                    We also develop our own products. Dociqo grew out of a familiar problem for families — finding an important document when it matters and remembering to renew it on time.
                   </p>
                 </motion.div>
 
